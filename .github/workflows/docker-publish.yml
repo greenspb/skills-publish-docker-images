@@ -32,4 +32,4 @@ jobs:
           platforms: linux/amd64,linux/arm64
           tags: |
             ghcr.io/greenspb/skills-publish-docker-images/stackoverflown:main
-            ghcr.io/greenspb/skills-publish-docker-images/stackoverflown:${{ github.sha }}overflown:main
+            ghcr.io/greenspb/skills-publish-docker-images/stackoverflown:${{ github.sha }}
